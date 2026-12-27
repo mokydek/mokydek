@@ -28,6 +28,6 @@ Roblox and Unity projects. Click a game for screenshots, details and code. [Ру
 <table>
 <tr>
 <td width="50%" valign="top"><a href="games/poison-soul/README.md"><img src="games/poison-soul/cover.jpg" alt="Poison Soul"></a><br><b><a href="games/poison-soul/README.md">Poison Soul</a></b><br>Take the shape of your enemies and fight with their magic. Pixel art, five waves and a boss.<br><sub>Unity · 2D action</sub></td>
-<td width="50%"></td>
+<td width="50%" valign="top"><a href="games/crush-it/README.md"><img src="games/crush-it/cover.jpg" alt="Crush It"></a><br><b><a href="games/crush-it/README.md">Crush It</a></b><br>A scrapyard for six. Carry a tower of junk past the guard dogs and flatten it under your own press.<br><sub>Roblox · arcade for six</sub></td>
 </tr>
 </table>
