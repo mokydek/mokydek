@@ -2,6 +2,8 @@
 
 # Brush & Bite
 
+<a href="https://mokydek.github.io/mokydek/brush-and-bite/"><img src="../../assets/play-browser.en.svg" alt="Play in browser" height="44"></a>
+
 ![Brush & Bite](cover.jpg)
 
 A night clinic for monsters where the dentist is a little bird. Pull out forks and rubber ducks, brush, rinse, catch the germs and choose a new smile.
@@ -13,7 +15,7 @@ A night clinic for monsters where the dentist is a little bird. Pull out forks a
 <tr><td><b>Controls</b></td><td>Mouse and keyboard, or touch</td></tr>
 <tr><td><b>Languages</b></td><td>English, Russian</td></tr>
 <tr><td><b>Tools</b></td><td>C#, Blender, Claude</td></tr>
-<tr><td><b>Status</b></td><td>Browser build ready, December 2026</td></tr>
+<tr><td><b>Version</b></td><td>1.0.0, December 2026</td></tr>
 </table>
 
 ## Gameplay

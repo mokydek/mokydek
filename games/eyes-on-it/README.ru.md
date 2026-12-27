@@ -2,7 +2,7 @@
 
 # Eyes On It
 
-**[Играть в Roblox](https://www.roblox.com/games/138363577850078)**
+<a href="https://www.roblox.com/games/138363577850078"><img src="../../assets/play-roblox.ru.svg" alt="Играть в Roblox" height="44"></a>
 
 ![Eyes On It](cover.jpg)
 

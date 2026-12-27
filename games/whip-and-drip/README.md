@@ -2,6 +2,8 @@
 
 # Whip & Drip
 
+<a href="https://mokydek.github.io/mokydek/whip-and-drip/"><img src="../../assets/play-browser.en.svg" alt="Play in browser" height="44"></a>
+
 ![Whip & Drip](cover.jpg)
 
 A raccoon baker makes cakes to order. The cream lies where you pipe it, the scraper really evens it out, the glaze drips down the side, and the first slice shows the layers inside.
@@ -13,7 +15,7 @@ A raccoon baker makes cakes to order. The cream lies where you pipe it, the scra
 <tr><td><b>Controls</b></td><td>Mouse and keyboard, or touch</td></tr>
 <tr><td><b>Languages</b></td><td>English, Russian</td></tr>
 <tr><td><b>Tools</b></td><td>C#, Blender, Claude</td></tr>
-<tr><td><b>Status</b></td><td>Browser build ready, December 2026</td></tr>
+<tr><td><b>Version</b></td><td>1.0.0, December 2026</td></tr>
 </table>
 
 ## Gameplay

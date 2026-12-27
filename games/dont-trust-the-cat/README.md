@@ -2,6 +2,8 @@
 
 # Don't Trust the Cat
 
+<a href="https://mokydek.github.io/mokydek/dont-trust-the-cat/"><img src="../../assets/play-browser.en.svg" alt="Play in browser" height="44"></a>
+
 ![Don't Trust the Cat](cover.jpg)
 
 You are a small paper hero inside a pop-up book. The cat explains every page, and every word he says is a lie, so the opposite is your hint. Reach the door before the page turns against you.
@@ -13,7 +15,7 @@ You are a small paper hero inside a pop-up book. The cat explains every page, an
 <tr><td><b>Controls</b></td><td>Keyboard, touch or gamepad</td></tr>
 <tr><td><b>Languages</b></td><td>English, Russian</td></tr>
 <tr><td><b>Tools</b></td><td>C#, Blender, Claude</td></tr>
-<tr><td><b>Status</b></td><td>Browser build ready, December 2026</td></tr>
+<tr><td><b>Version</b></td><td>1.0.0, December 2026</td></tr>
 </table>
 
 ## Gameplay

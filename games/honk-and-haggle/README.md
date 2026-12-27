@@ -2,6 +2,8 @@
 
 # Honk & Haggle
 
+<a href="https://mokydek.github.io/mokydek/honk-and-haggle/"><img src="../../assets/play-browser.en.svg" alt="Play in browser" height="44"></a>
+
 ![Honk & Haggle](cover.jpg)
 
 A small car dealership in a town of animals. Find a car in the adverts, talk the seller down, have it towed, bring it back to life, name your price and see how much the customer will take.
@@ -13,7 +15,7 @@ A small car dealership in a town of animals. Find a car in the adverts, talk the
 <tr><td><b>Controls</b></td><td>Keyboard, touch or gamepad</td></tr>
 <tr><td><b>Languages</b></td><td>English, Russian</td></tr>
 <tr><td><b>Tools</b></td><td>C#, Blender, Claude</td></tr>
-<tr><td><b>Status</b></td><td>Version 1.0.4, browser build ready, December 2026</td></tr>
+<tr><td><b>Version</b></td><td>1.0.4, December 2026</td></tr>
 </table>
 
 ## Gameplay

@@ -2,7 +2,7 @@
 
 # Name It
 
-**[Play on Roblox](https://www.roblox.com/games/124539284189302)**
+<a href="https://www.roblox.com/games/124539284189302"><img src="../../assets/play-roblox.en.svg" alt="Play on Roblox" height="44"></a>
 
 ![Name It](cover.jpg)
 

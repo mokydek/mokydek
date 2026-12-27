@@ -2,6 +2,8 @@
 
 # Snip & Snuggle
 
+<a href="https://mokydek.github.io/mokydek/snip-and-snuggle/"><img src="../../assets/play-browser.en.svg" alt="Play in browser" height="44"></a>
+
 ![Snip & Snuggle](cover.jpg)
 
 A raccoon runs a grooming salon. Under every shaggy coat a haircut is hiding: wash off the mud, blow-dry, cut along the shape, choose colours and an accessory, and take a photo.
@@ -13,7 +15,7 @@ A raccoon runs a grooming salon. Under every shaggy coat a haircut is hiding: wa
 <tr><td><b>Controls</b></td><td>Mouse and keyboard, or touch</td></tr>
 <tr><td><b>Languages</b></td><td>English, Russian</td></tr>
 <tr><td><b>Tools</b></td><td>C#, Blender, Claude</td></tr>
-<tr><td><b>Status</b></td><td>Browser build ready, December 2026</td></tr>
+<tr><td><b>Version</b></td><td>1.0.0, December 2026</td></tr>
 </table>
 
 ## Gameplay

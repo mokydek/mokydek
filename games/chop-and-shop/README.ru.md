@@ -2,7 +2,9 @@
 
 # Chop & Shop
 
-**[Играть в браузере](https://mokydek.github.io/GenAIJam/)** · **[Исходный код](https://github.com/mokydek/GenAIJam)**
+<a href="https://mokydek.github.io/GenAIJam/"><img src="../../assets/play-browser.ru.svg" alt="Играть в браузере" height="44"></a>
+
+**[Исходный код](https://github.com/mokydek/GenAIJam)**
 
 ![Chop & Shop](cover.jpg)
 

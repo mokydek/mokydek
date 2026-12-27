@@ -2,7 +2,7 @@
 
 # Noctum
 
-**[Играть в Roblox](https://www.roblox.com/games/90223240571288)**
+<a href="https://www.roblox.com/games/90223240571288"><img src="../../assets/play-roblox.ru.svg" alt="Играть в Roblox" height="44"></a>
 
 ![Noctum](cover.jpg)
 

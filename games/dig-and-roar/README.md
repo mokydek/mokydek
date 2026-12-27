@@ -2,6 +2,8 @@
 
 # Dig & Roar
 
+<a href="https://mokydek.github.io/mokydek/dig-and-roar/"><img src="../../assets/play-browser.en.svg" alt="Play in browser" height="44"></a>
+
 ![Dig & Roar](cover.jpg)
 
 A raccoon explorer digs dinosaurs out of solid rock. You carve the boulder as you like, look for bones with an X-ray, clean them and put the skeleton together. Then it roars and moves to the museum.
@@ -13,7 +15,7 @@ A raccoon explorer digs dinosaurs out of solid rock. You carve the boulder as yo
 <tr><td><b>Controls</b></td><td>Mouse and keyboard, or touch</td></tr>
 <tr><td><b>Languages</b></td><td>English, Russian</td></tr>
 <tr><td><b>Tools</b></td><td>C#, Blender, Claude</td></tr>
-<tr><td><b>Status</b></td><td>Browser build ready, December 2026</td></tr>
+<tr><td><b>Version</b></td><td>1.0.0, December 2026</td></tr>
 </table>
 
 ## Gameplay

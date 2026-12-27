@@ -2,6 +2,8 @@
 
 # Bash & Slash
 
+<a href="https://mokydek.github.io/mokydek/bash-and-slash/"><img src="../../assets/play-browser.en.svg" alt="Play in browser" height="44"></a>
+
 ![Bash & Slash](cover.jpg)
 
 A raccoon smith forges to order, from a horseshoe to a dragon sword. The bar of metal really changes its shape under the hammer and cools down while you work.
@@ -13,7 +15,7 @@ A raccoon smith forges to order, from a horseshoe to a dragon sword. The bar of 
 <tr><td><b>Controls</b></td><td>Mouse and keyboard, or touch</td></tr>
 <tr><td><b>Languages</b></td><td>English, Russian</td></tr>
 <tr><td><b>Tools</b></td><td>C#, Blender, Claude</td></tr>
-<tr><td><b>Status</b></td><td>Browser build ready, December 2026</td></tr>
+<tr><td><b>Version</b></td><td>1.0.0, December 2026</td></tr>
 </table>
 
 ## Gameplay

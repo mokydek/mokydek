@@ -2,6 +2,8 @@
 
 # Stock & Roll
 
+<a href="https://mokydek.github.io/mokydek/stock-and-roll/"><img src="../../assets/play-browser.en.svg" alt="Play in browser" height="44"></a>
+
 ![Stock & Roll](cover.jpg)
 
 The capybara skates through his own shop: carries crates to the shelves, serves the queue at the till and chases a raccoon thief. One shelf of apples grows into a supermarket with a treats hall and a music and toys hall.
@@ -13,7 +15,7 @@ The capybara skates through his own shop: carries crates to the shelves, serves 
 <tr><td><b>Controls</b></td><td>Keyboard, mouse, touch or gamepad</td></tr>
 <tr><td><b>Languages</b></td><td>English, Russian</td></tr>
 <tr><td><b>Tools</b></td><td>C#, Blender, Claude</td></tr>
-<tr><td><b>Status</b></td><td>Browser build ready, December 2026</td></tr>
+<tr><td><b>Version</b></td><td>1.0.0, December 2026</td></tr>
 </table>
 
 ## Gameplay

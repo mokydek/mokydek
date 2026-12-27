@@ -2,6 +2,8 @@
 
 # Wrong Floor, Sir
 
+<a href="https://mokydek.github.io/mokydek/wrong-floor-sir/"><img src="../../assets/play-browser.en.svg" alt="Play in browser" height="44"></a>
+
 ![Wrong Floor, Sir](cover.jpg)
 
 You are the lift boy of an old hotel. The doors open, and you have a few seconds to notice whether something is wrong with the hall or the guest. If all is well, wave them in. If not, shut the gate.
@@ -13,7 +15,7 @@ You are the lift boy of an old hotel. The doors open, and you have a few seconds
 <tr><td><b>Controls</b></td><td>Mouse and keyboard, or touch</td></tr>
 <tr><td><b>Languages</b></td><td>English, Russian</td></tr>
 <tr><td><b>Tools</b></td><td>C#, Blender, Claude</td></tr>
-<tr><td><b>Status</b></td><td>Browser build ready, December 2026</td></tr>
+<tr><td><b>Version</b></td><td>1.0.0, December 2026</td></tr>
 </table>
 
 ## Gameplay

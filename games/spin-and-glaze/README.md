@@ -2,6 +2,8 @@
 
 # Spin & Glaze
 
+<a href="https://mokydek.github.io/mokydek/spin-and-glaze/"><img src="../../assets/play-browser.en.svg" alt="Play in browser" height="44"></a>
+
 ![Spin & Glaze](cover.jpg)
 
 A raccoon potter works in a studio by the sea. Every pot goes from a lump of clay to its first use: a mouse sits in the teapot, a genie comes out of the bottle.
@@ -13,7 +15,7 @@ A raccoon potter works in a studio by the sea. Every pot goes from a lump of cla
 <tr><td><b>Controls</b></td><td>Mouse and keyboard, or touch</td></tr>
 <tr><td><b>Languages</b></td><td>English, Russian</td></tr>
 <tr><td><b>Tools</b></td><td>C#, Blender, Claude</td></tr>
-<tr><td><b>Status</b></td><td>Browser build ready, December 2026</td></tr>
+<tr><td><b>Version</b></td><td>1.0.0, December 2026</td></tr>
 </table>
 
 ## Gameplay

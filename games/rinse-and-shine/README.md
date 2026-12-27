@@ -2,6 +2,8 @@
 
 # Rinse & Shine
 
+<a href="https://mokydek.github.io/mokydek/rinse-and-shine/"><img src="../../assets/play-browser.en.svg" alt="Play in browser" height="44"></a>
+
 ![Rinse & Shine](cover.jpg)
 
 Customers bring things that fell into a swamp, stood in soot or came back from the moon. Take the washer, walk around and rinse off every spot until the thing shines.
@@ -13,7 +15,7 @@ Customers bring things that fell into a swamp, stood in soot or came back from t
 <tr><td><b>Controls</b></td><td>Mouse and keyboard, or touch</td></tr>
 <tr><td><b>Languages</b></td><td>English, Russian</td></tr>
 <tr><td><b>Tools</b></td><td>C#, Blender, Claude</td></tr>
-<tr><td><b>Status</b></td><td>Version 1.0.1, browser build ready, December 2026</td></tr>
+<tr><td><b>Version</b></td><td>1.0.1, December 2026</td></tr>
 </table>
 
 ## Gameplay

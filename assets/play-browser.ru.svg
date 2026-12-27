@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="228" height="44" viewBox="0 0 228 44" role="img" aria-label="Играть в браузере">
+<rect width="228" height="44" rx="8" fill="#1f883d"/>
+<path d="M20 13.5v17a1.5 1.5 0 0 0 2.3 1.3l13.4-8.5a1.5 1.5 0 0 0 0-2.6L22.3 12.2A1.5 1.5 0 0 0 20 13.5z" fill="#fff"/>
+<text x="48" y="28" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#fff">Играть в браузере</text>
+</svg>

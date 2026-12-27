@@ -2,6 +2,8 @@
 
 # Howl & Towel
 
+<a href="https://mokydek.github.io/mokydek/howl-and-towel/"><img src="../../assets/play-browser.en.svg" alt="Play in browser" height="44"></a>
+
 ![Howl & Towel](cover.jpg)
 
 Hand out keys, clean rooms, make beds and carry towels in a hotel where the guests are werewolves, mummies, ghosts and a dragon. The bellhop does everything by coming close, so one stick or one mouse button is enough.
@@ -13,7 +15,7 @@ Hand out keys, clean rooms, make beds and carry towels in a hotel where the gues
 <tr><td><b>Controls</b></td><td>Keyboard, mouse, touch or gamepad</td></tr>
 <tr><td><b>Languages</b></td><td>English, Russian</td></tr>
 <tr><td><b>Tools</b></td><td>C#, Blender, Claude</td></tr>
-<tr><td><b>Status</b></td><td>Browser build ready, December 2026</td></tr>
+<tr><td><b>Version</b></td><td>1.0.0, December 2026</td></tr>
 </table>
 
 ## Gameplay
