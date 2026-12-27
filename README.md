@@ -13,4 +13,8 @@ Roblox and Unity projects. Click a game for screenshots, details and code. [Ру
 <td width="50%" valign="top"><a href="games/noctum/README.md"><img src="games/noctum/cover.jpg" alt="Noctum"></a><br><b><a href="games/noctum/README.md">Noctum</a></b><br>One player becomes the monster, up to seven try to escape. Six monsters, each with its own map.<br><sub>Roblox · one against all horror · <a href="https://www.roblox.com/games/90223240571288">Play on Roblox</a></sub></td>
 <td width="50%" valign="top"><a href="games/name-it/README.md"><img src="games/name-it/cover.jpg" alt="Name It"></a><br><b><a href="games/name-it/README.md">Name It</a></b><br>Write a name on a blueprint and the thing climbs out of the drawing. Two teams fight over a crystal.<br><sub>Roblox · team battle · <a href="https://www.roblox.com/games/124539284189302">Play on Roblox</a></sub></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="games/grab-a-spell/README.md"><img src="games/grab-a-spell/cover.jpg" alt="Grab a Spell"></a><br><b><a href="games/grab-a-spell/README.md">Grab a Spell</a></b><br>Pick a class, take four spells out of forty and win two rounds. From 1v1 to 4v4.<br><sub>Roblox · magic duels · <a href="https://www.roblox.com/games/138178310542417">Play on Roblox</a></sub></td>
+<td width="50%"></td>
+</tr>
 </table>
