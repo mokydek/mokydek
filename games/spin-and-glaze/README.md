@@ -35,7 +35,7 @@ A raccoon potter works in a studio by the sea. Every pot goes from a lump of cla
 
 ## Code samples
 
-These files are taken from the project unchanged.
+All the code is in a private repository. These files are taken from it unchanged.
 
 - [`Wall.cs`](code/Wall.cs): the clay wall on the wheel
 

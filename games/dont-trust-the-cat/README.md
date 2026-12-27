@@ -36,7 +36,7 @@ You are a small paper hero inside a pop-up book. The cat explains every page, an
 
 ## Code samples
 
-These files are taken from the project unchanged.
+All the code is in a private repository. These files are taken from it unchanged.
 
 - [`Sim.cs`](code/Sim.cs): the simulation of a page
 - [`Cutter.cs`](code/Cutter.cs): cuts the paper scenery while the game runs

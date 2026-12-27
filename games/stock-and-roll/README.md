@@ -36,7 +36,7 @@ The capybara skates through his own shop: carries crates to the shelves, serves 
 
 ## Code samples
 
-These files are taken from the project unchanged.
+All the code is in a private repository. These files are taken from it unchanged.
 
 - [`Staff.cs`](code/Staff.cs): the turtles, the goose, the raccoon and his banana peel
 - [`Customer.cs`](code/Customer.cs): a customer from the door to the till

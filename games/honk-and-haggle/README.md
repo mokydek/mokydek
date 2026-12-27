@@ -35,7 +35,7 @@ A small car dealership in a town of animals. Find a car in the adverts, talk the
 
 ## Code samples
 
-These files are taken from the project unchanged.
+All the code is in a private repository. These files are taken from it unchanged.
 
 - [`Customer.cs`](code/Customer.cs): a visitor: looks, haggles, buys or leaves
 - [`CarDB.cs`](code/CarDB.cs): the cars and what is wrong with them

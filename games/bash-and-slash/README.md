@@ -36,7 +36,7 @@ A raccoon smith forges to order, from a horseshoe to a dragon sword. The bar of 
 
 ## Code samples
 
-These files are taken from the project unchanged.
+All the code is in a private repository. These files are taken from it unchanged.
 
 - [`Items.cs`](code/Items.cs): the strip of metal and how it bends
 - [`Billet.cs`](code/Billet.cs): the piece on its way through the smithy

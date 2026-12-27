@@ -35,7 +35,7 @@ Customers bring things that fell into a swamp, stood in soot or came back from t
 
 ## Code samples
 
-These files are taken from the project unchanged.
+All the code is in a private repository. These files are taken from it unchanged.
 
 - [`Washable.cs`](code/Washable.cs): a thing that can be washed
 - [`ThingData.cs`](code/ThingData.cs): the counting points baked in the editor

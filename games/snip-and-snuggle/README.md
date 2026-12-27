@@ -34,7 +34,7 @@ A raccoon runs a grooming salon. Under every shaggy coat a haircut is hiding: wa
 
 ## Code samples
 
-These files are taken from the project unchanged.
+All the code is in a private repository. These files are taken from it unchanged.
 
 - [`Pet.cs`](code/Pet.cs): the animal on the table
 - [`Coat.cs`](code/Coat.cs): all tufts of one animal in one mesh

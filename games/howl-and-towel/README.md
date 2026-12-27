@@ -35,7 +35,7 @@ Hand out keys, clean rooms, make beds and carry towels in a hotel where the gues
 
 ## Code samples
 
-These files are taken from the project unchanged.
+All the code is in a private repository. These files are taken from it unchanged.
 
 - [`Body.cs`](code/Body.cs): moves every character without a skeleton
 - [`Layout.cs`](code/Layout.cs): the floor plan and the path search

@@ -36,7 +36,7 @@ A night clinic for monsters where the dentist is a little bird. Pull out forks a
 
 ## Code samples
 
-These files are taken from the project unchanged.
+All the code is in a private repository. These files are taken from it unchanged.
 
 - [`Teeth.cs`](code/Teeth.cs): the teeth and the picture of their dirt
 

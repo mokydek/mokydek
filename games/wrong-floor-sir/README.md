@@ -35,7 +35,7 @@ You are the lift boy of an old hotel. The doors open, and you have a few seconds
 
 ## Code samples
 
-These files are taken from the project unchanged.
+All the code is in a private repository. These files are taken from it unchanged.
 
 - [`Nights.cs`](code/Nights.cs): decides who rings when
 - [`World.cs`](code/World.cs): the lift, the two cameras and the light

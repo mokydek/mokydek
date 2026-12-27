@@ -35,7 +35,7 @@ A raccoon explorer digs dinosaurs out of solid rock. You carve the boulder as yo
 
 ## Code samples
 
-These files are taken from the project unchanged.
+All the code is in a private repository. These files are taken from it unchanged.
 
 - [`Rock.cs`](code/Rock.cs): the boulder that can be carved anywhere
 - [`Skeleton.cs`](code/Skeleton.cs): a living skeleton in one mesh

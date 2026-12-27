@@ -36,7 +36,7 @@ A raccoon baker makes cakes to order. The cream lies where you pipe it, the scra
 
 ## Code samples
 
-These files are taken from the project unchanged.
+All the code is in a private repository. These files are taken from it unchanged.
 
 - [`Frost.cs`](code/Frost.cs): cream, scraper and dripping glaze
 
