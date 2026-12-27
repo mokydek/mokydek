@@ -16,7 +16,7 @@ An abandoned house in the middle of an endless icy wasteland. Outside there is s
 
 ## Gameplay
 
-- Gather things and throw them into the fireplace: the fire starts after fifteen and burns out in time
+- Gather things and throw them into the fireplace: the fire starts with the fifteenth and goes out after a while
 - It is warm only right next to the fire, and in the cold your body temperature drops from 36.6 °C
 - The monster patrols the area and gives chase when you come too close
 - Five inventory slots for everything you find
