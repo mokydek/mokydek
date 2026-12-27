@@ -27,7 +27,7 @@ Fast duels on islands in the sky. A mage keeps the distance, a warrior gets stro
 
 - The server decides every hit, cooldown and purchase. Projectiles live on the server as plain numbers, and players’ devices only draw them
 - A training dummy goes through the same code as a player, so the damage in the yard is the damage in a fight
-- Character animations are written in code as joint rotations, without uploaded animation files
+- Character animations are stored in the code as joint rotations, without uploaded animation files
 - Guild names are claimed so that two servers cannot give the same name to different guilds
 
 ## Code samples
