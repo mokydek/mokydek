@@ -34,4 +34,8 @@
 <td width="50%" valign="top"><a href="games/steal-a-marine-creatures/README.ru.md"><img src="games/steal-a-marine-creatures/cover.jpg" alt="Steal a Marine Creatures"></a><br><b><a href="games/steal-a-marine-creatures/README.ru.md">Steal a Marine Creatures</a></b><br>Нырните, украдите руну из-под носа у стража и вырастите из неё морское существо. Пять глубин, сорок существ.<br><sub>Roblox · подводные кражи</sub></td>
 <td width="50%" valign="top"><a href="games/make-a-firework/README.ru.md"><img src="games/make-a-firework/cover.jpg" alt="Make a Firework"></a><br><b><a href="games/make-a-firework/README.ru.md">Make a Firework</a></b><br>Соберите материалы, сделайте ракету и запустите её ночью. Искры рисуют дракона, замок или медузу.<br><sub>Roblox · симулятор фестиваля</sub></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="games/trap-duels/README.ru.md"><img src="games/trap-duels/cover.jpg" alt="Trap Duels"></a><br><b><a href="games/trap-duels/README.ru.md">Trap Duels</a></b><br>Десять секунд, чтобы заставить полосу соперника ловушками, а потом забег по той, что он приготовил вам.<br><sub>Roblox · дуэль 1 на 1</sub></td>
+<td width="50%"></td>
+</tr>
 </table>

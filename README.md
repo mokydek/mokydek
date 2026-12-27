@@ -34,4 +34,8 @@ Roblox and Unity projects. Click a game for screenshots, details and code. [Ру
 <td width="50%" valign="top"><a href="games/steal-a-marine-creatures/README.md"><img src="games/steal-a-marine-creatures/cover.jpg" alt="Steal a Marine Creatures"></a><br><b><a href="games/steal-a-marine-creatures/README.md">Steal a Marine Creatures</a></b><br>Dive, steal a rune from under the guard’s nose and hatch a sea creature from it. Five depths, forty creatures.<br><sub>Roblox · underwater heist</sub></td>
 <td width="50%" valign="top"><a href="games/make-a-firework/README.md"><img src="games/make-a-firework/cover.jpg" alt="Make a Firework"></a><br><b><a href="games/make-a-firework/README.md">Make a Firework</a></b><br>Gather materials, build a rocket and launch it at night. The sparks draw a dragon, a castle or a jellyfish.<br><sub>Roblox · festival simulator</sub></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="games/trap-duels/README.md"><img src="games/trap-duels/cover.jpg" alt="Trap Duels"></a><br><b><a href="games/trap-duels/README.md">Trap Duels</a></b><br>Ten seconds to fill your opponent’s lane with traps, then a race on the lane they prepared for you.<br><sub>Roblox · 1v1 duel</sub></td>
+<td width="50%"></td>
+</tr>
 </table>
