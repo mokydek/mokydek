@@ -2,8 +2,6 @@
 
 # Grab a Spell
 
-**[Play on Roblox](https://www.roblox.com/games/138178310542417)**
-
 ![Grab a Spell](cover.jpg)
 
 Fast duels on islands in the sky. A mage keeps the distance, a warrior gets stronger from taking hits. Between rounds you can change both the class and the spells.
@@ -13,6 +11,7 @@ Fast duels on islands in the sky. A mage keeps the distance, a warrior gets stro
 <tr><td><b>Players</b></td><td>1v1 to 4v4, free-for-all for 12</td></tr>
 <tr><td><b>Tools</b></td><td>Luau, Blender, Claude</td></tr>
 <tr><td><b>Code</b></td><td>73 scripts, 49,000 lines</td></tr>
+<tr><td><b>Status</b></td><td>Nearly ready, not open to players yet</td></tr>
 </table>
 
 ## Gameplay
