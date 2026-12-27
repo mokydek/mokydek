@@ -21,7 +21,7 @@ One monster hunts in the dark, the rest hide, run and look for a way out. Play w
 - Six monsters: Faceless, Wendigo, Mimi, the Pirate, the Pumpkin Reaper and Giggles the Clown. Each has three abilities and its own map
 - Each map has its own task: collect notes, light bonfires, repair fuse boxes, find tickets
 - Hide in furniture, vault over barriers, squeeze through gaps the monster cannot pass, or stun it with a bat or firecrackers
-- Every night can bring an event: fog, power surges, supply drops, adrenaline
+- Every night can bring an event: fog, power surges, hidden supplies, adrenaline
 - Stamina, fear and sanity change how your character runs and what you see
 
 ## Under the hood
