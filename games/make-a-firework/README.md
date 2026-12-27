@@ -10,7 +10,7 @@ Everyone on the island lives by the same clock. During the day you make rockets,
 <tr><td><b>Platform</b></td><td>Roblox: computer and phone</td></tr>
 <tr><td><b>Players</b></td><td>Up to 8, each with a yard</td></tr>
 <tr><td><b>Tools</b></td><td>Luau, Blender, Claude</td></tr>
-<tr><td><b>Code</b></td><td>82 scripts, 14,700 lines</td></tr>
+<tr><td><b>Code</b></td><td>82 scripts, 14,600 lines</td></tr>
 <tr><td><b>Status</b></td><td>Prototype, still in progress</td></tr>
 </table>
 

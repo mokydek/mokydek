@@ -38,4 +38,8 @@
 <td width="50%" valign="top"><a href="games/trap-duels/README.ru.md"><img src="games/trap-duels/cover.jpg" alt="Trap Duels"></a><br><b><a href="games/trap-duels/README.ru.md">Trap Duels</a></b><br>Десять секунд, чтобы заставить полосу соперника ловушками, а потом забег по той, что он приготовил вам.<br><sub>Roblox · дуэль 1 на 1</sub></td>
 <td width="50%" valign="top"><a href="games/seventh-floor/README.ru.md"><img src="games/seventh-floor/cover.jpg" alt="Seventh Floor"></a><br><b><a href="games/seventh-floor/README.ru.md">Seventh Floor</a></b><br>Лифт, в котором горит только кнопка «7». Одна и та же квартира три раза, и с каждым разом хуже.<br><sub>Roblox · психологический хоррор</sub></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="games/static/README.ru.md"><img src="games/static/cover.jpg" alt="Static"></a><br><b><a href="games/static/README.ru.md">Static</a></b><br>Пять ночей на метеостанции далеко на севере. Вы передаёте сводки по рации, а станция понемногу гаснет.<br><sub>Roblox · психологический хоррор</sub></td>
+<td width="50%"></td>
+</tr>
 </table>
