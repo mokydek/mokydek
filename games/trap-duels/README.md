@@ -27,7 +27,7 @@ Each player gets 100 points for traps and spends them on the lane where the othe
 
 - The whole arena is built by code from simple parts, so there is nothing to lose in the place file
 - The server checks every trap: the phase, the budget, the cell and whether it is free
-- Your own traps are drawn only on your device, so the opponent cannot see them in any way
+- Your own traps are drawn only on your device, so the opponent does not see them
 
 ## Code samples
 

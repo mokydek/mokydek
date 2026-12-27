@@ -36,6 +36,6 @@ Roblox and Unity projects. Click a game for screenshots, details and code. [Ру
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="games/trap-duels/README.md"><img src="games/trap-duels/cover.jpg" alt="Trap Duels"></a><br><b><a href="games/trap-duels/README.md">Trap Duels</a></b><br>Ten seconds to fill your opponent’s lane with traps, then a race on the lane they prepared for you.<br><sub>Roblox · 1v1 duel</sub></td>
-<td width="50%"></td>
+<td width="50%" valign="top"><a href="games/seventh-floor/README.md"><img src="games/seventh-floor/cover.jpg" alt="Seventh Floor"></a><br><b><a href="games/seventh-floor/README.md">Seventh Floor</a></b><br>A lift where only the button “7” is lit. The same flat three times, and each time it is worse.<br><sub>Roblox · psychological horror</sub></td>
 </tr>
 </table>
