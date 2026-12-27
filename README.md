@@ -6,15 +6,19 @@ Roblox and Unity projects. Click a game for screenshots, details and code. [Ру
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="games/legal-boxing/README.md"><img src="games/legal-boxing/cover.jpg" alt="Legal Boxing"></a><br><b><a href="games/legal-boxing/README.md">Legal Boxing</a></b><br>Ranked first-person boxing against real players. Four boxing schools, a gym and gloves to collect.<br><sub>Roblox · online boxing · <a href="https://www.roblox.com/games/93618011035540">Play on Roblox</a></sub></td>
 <td width="50%" valign="top"><a href="games/chop-and-shop/README.md"><img src="games/chop-and-shop/cover.jpg" alt="Chop &amp; Shop"></a><br><b><a href="games/chop-and-shop/README.md">Chop &amp; Shop</a></b><br>Buy groceries, cook and serve live customers with up to four chefs online. GenAI Jam 2026 finalist.<br><sub>Unity · co-op cooking · <a href="https://mokydek.github.io/GenAIJam/">Play in browser</a> · <a href="https://github.com/mokydek/GenAIJam">Source code</a></sub></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="games/eyes-on-it/README.md"><img src="games/eyes-on-it/cover.jpg" alt="Eyes On It"></a><br><b><a href="games/eyes-on-it/README.md">Eyes On It</a></b><br>The monster moves only when nobody is looking at it. An endless corridor for one to four players.<br><sub>Roblox · co-op horror · <a href="https://www.roblox.com/games/138363577850078">Play on Roblox</a></sub></td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="games/noctum/README.md"><img src="games/noctum/cover.jpg" alt="Noctum"></a><br><b><a href="games/noctum/README.md">Noctum</a></b><br>One player becomes the monster, up to seven try to escape. Six monsters, each with its own map.<br><sub>Roblox · one against all horror · <a href="https://www.roblox.com/games/90223240571288">Play on Roblox</a></sub></td>
-<td width="50%" valign="top"><a href="games/name-it/README.md"><img src="games/name-it/cover.jpg" alt="Name It"></a><br><b><a href="games/name-it/README.md">Name It</a></b><br>Write a name on a blueprint and the thing climbs out of the drawing. Two teams fight over a crystal.<br><sub>Roblox · team battle · <a href="https://www.roblox.com/games/124539284189302">Play on Roblox</a></sub></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="games/name-it/README.md"><img src="games/name-it/cover.jpg" alt="Name It"></a><br><b><a href="games/name-it/README.md">Name It</a></b><br>Write a name on a blueprint and the thing climbs out of the drawing. Two teams fight over a crystal.<br><sub>Roblox · team battle · <a href="https://www.roblox.com/games/124539284189302">Play on Roblox</a></sub></td>
 <td width="50%" valign="top"><a href="games/grab-a-spell/README.md"><img src="games/grab-a-spell/cover.jpg" alt="Grab a Spell"></a><br><b><a href="games/grab-a-spell/README.md">Grab a Spell</a></b><br>Pick a class, take four spells out of forty and win two rounds. From 1v1 to 4v4.<br><sub>Roblox · magic duels · <a href="https://www.roblox.com/games/138178310542417">Play on Roblox</a></sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="games/seal-the-driveway/README.md"><img src="games/seal-the-driveway/cover.jpg" alt="Seal the Driveway!"></a><br><b><a href="games/seal-the-driveway/README.md">Seal the Driveway!</a></b><br>Clear the litter, pour sealer and spread it over a cracked driveway until it shines.<br><sub>Roblox · relaxing co-op job · <a href="https://www.roblox.com/games/93292814164695">Play on Roblox</a></sub></td>
 <td width="50%"></td>
 </tr>
 </table>

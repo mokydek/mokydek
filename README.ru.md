@@ -6,15 +6,19 @@
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="games/legal-boxing/README.ru.md"><img src="games/legal-boxing/cover.jpg" alt="Legal Boxing"></a><br><b><a href="games/legal-boxing/README.ru.md">Legal Boxing</a></b><br>Рейтинговый бокс от первого лица против настоящих игроков. Четыре школы бокса, зал и коллекция перчаток.<br><sub>Roblox · онлайн-бокс · <a href="https://www.roblox.com/games/93618011035540">Играть в Roblox</a></sub></td>
 <td width="50%" valign="top"><a href="games/chop-and-shop/README.ru.md"><img src="games/chop-and-shop/cover.jpg" alt="Chop &amp; Shop"></a><br><b><a href="games/chop-and-shop/README.ru.md">Chop &amp; Shop</a></b><br>Покупайте продукты, готовьте и подавайте блюда живым клиентам, до четырёх поваров онлайн. Финалист GenAI Jam 2026.<br><sub>Unity · кооперативная кухня · <a href="https://mokydek.github.io/GenAIJam/">Играть в браузере</a> · <a href="https://github.com/mokydek/GenAIJam">Исходный код</a></sub></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="games/eyes-on-it/README.ru.md"><img src="games/eyes-on-it/cover.jpg" alt="Eyes On It"></a><br><b><a href="games/eyes-on-it/README.ru.md">Eyes On It</a></b><br>Монстр двигается, только когда на него никто не смотрит. Бесконечный коридор для одного или команды до четырёх человек.<br><sub>Roblox · кооперативный хоррор · <a href="https://www.roblox.com/games/138363577850078">Играть в Roblox</a></sub></td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="games/noctum/README.ru.md"><img src="games/noctum/cover.jpg" alt="Noctum"></a><br><b><a href="games/noctum/README.ru.md">Noctum</a></b><br>Один игрок становится монстром, остальные, до семи человек, пытаются сбежать. Шесть монстров, у каждого своя карта.<br><sub>Roblox · хоррор «один против всех» · <a href="https://www.roblox.com/games/90223240571288">Играть в Roblox</a></sub></td>
-<td width="50%" valign="top"><a href="games/name-it/README.ru.md"><img src="games/name-it/cover.jpg" alt="Name It"></a><br><b><a href="games/name-it/README.ru.md">Name It</a></b><br>Напишите название на чертеже, и предмет вылезет из рисунка. Две команды сражаются за кристалл.<br><sub>Roblox · командный бой · <a href="https://www.roblox.com/games/124539284189302">Играть в Roblox</a></sub></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="games/name-it/README.ru.md"><img src="games/name-it/cover.jpg" alt="Name It"></a><br><b><a href="games/name-it/README.ru.md">Name It</a></b><br>Напишите название на чертеже, и предмет вылезет из рисунка. Две команды сражаются за кристалл.<br><sub>Roblox · командный бой · <a href="https://www.roblox.com/games/124539284189302">Играть в Roblox</a></sub></td>
 <td width="50%" valign="top"><a href="games/grab-a-spell/README.ru.md"><img src="games/grab-a-spell/cover.jpg" alt="Grab a Spell"></a><br><b><a href="games/grab-a-spell/README.ru.md">Grab a Spell</a></b><br>Выберите класс, возьмите четыре заклинания из сорока и выиграйте два раунда. От 1 на 1 до 4 на 4.<br><sub>Roblox · магические дуэли · <a href="https://www.roblox.com/games/138178310542417">Играть в Roblox</a></sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="games/seal-the-driveway/README.ru.md"><img src="games/seal-the-driveway/cover.jpg" alt="Seal the Driveway!"></a><br><b><a href="games/seal-the-driveway/README.ru.md">Seal the Driveway!</a></b><br>Уберите мусор, вылейте герметик и растяните его по старой дороге, пока она не заблестит.<br><sub>Roblox · спокойная кооперативная работа · <a href="https://www.roblox.com/games/93292814164695">Играть в Roblox</a></sub></td>
 <td width="50%"></td>
 </tr>
 </table>
