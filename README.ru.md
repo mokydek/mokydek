@@ -27,7 +27,7 @@
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="games/poison-soul/README.ru.md"><img src="games/poison-soul/cover.jpg" alt="Poison Soul"></a><br><b><a href="games/poison-soul/README.ru.md">Poison Soul</a></b><br>Забирайте облик врагов и сражайтесь их магией. Пиксельная графика, пять волн и босс.<br><sub>Unity · 2D-экшен</sub></td>
+<td width="50%" valign="top"><a href="games/poison-soul/README.ru.md"><img src="games/poison-soul/cover.jpg" alt="Poison Soul"></a><br><b><a href="games/poison-soul/README.ru.md">Poison Soul</a></b><br>Забирайте облик врагов и сражайтесь их магией. Пиксельная графика, четыре волны и босс.<br><sub>Unity · 2D-экшен</sub></td>
 <td width="50%" valign="top"><a href="games/crush-it/README.ru.md"><img src="games/crush-it/cover.jpg" alt="Crush It"></a><br><b><a href="games/crush-it/README.ru.md">Crush It</a></b><br>Свалка на шестерых. Пронесите башню лома мимо сторожевых собак и раздавите её своим прессом.<br><sub>Roblox · аркада на шестерых</sub></td>
 </tr>
 <tr>
