@@ -32,6 +32,6 @@ Roblox and Unity projects. Click a game for screenshots, details and code. [Ру
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="games/steal-a-marine-creatures/README.md"><img src="games/steal-a-marine-creatures/cover.jpg" alt="Steal a Marine Creatures"></a><br><b><a href="games/steal-a-marine-creatures/README.md">Steal a Marine Creatures</a></b><br>Dive, steal a rune from under the guard’s nose and hatch a sea creature from it. Five depths, forty creatures.<br><sub>Roblox · underwater heist</sub></td>
-<td width="50%"></td>
+<td width="50%" valign="top"><a href="games/make-a-firework/README.md"><img src="games/make-a-firework/cover.jpg" alt="Make a Firework"></a><br><b><a href="games/make-a-firework/README.md">Make a Firework</a></b><br>Gather materials, build a rocket and launch it at night. The sparks draw a dragon, a castle or a jellyfish.<br><sub>Roblox · festival simulator</sub></td>
 </tr>
 </table>
