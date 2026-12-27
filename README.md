@@ -60,3 +60,20 @@ Roblox and Unity projects. Click a game for screenshots, details and code. [Ру
 <td width="50%"></td>
 </tr>
 </table>
+
+## Early Unity projects
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="games/glitch-race/README.md"><img src="games/glitch-race/cover.jpg" alt="Glitch Race"></a><br><b><a href="games/glitch-race/README.md">Glitch Race</a></b><br>A race through a candy land where the tracks themselves are glitching.<br><sub>Unity · racing</sub></td>
+<td width="50%" valign="top"><a href="games/night-roder-delivery/README.md"><img src="games/night-roder-delivery/cover.jpg" alt="Night Roder Delivery"></a><br><b><a href="games/night-roder-delivery/README.md">Night Roder Delivery</a></b><br>A pizza courier on a motorbike in a night city full of zombies.<br><sub>Unity · delivery and survival</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="games/cold-winter/README.md"><img src="games/cold-winter/cover.jpg" alt="Cold Winter"></a><br><b><a href="games/cold-winter/README.md">Cold Winter</a></b><br>An abandoned house in an icy wasteland. The main enemy is not the monster but the cold.<br><sub>Unity · survival horror</sub></td>
+<td width="50%" valign="top"><a href="games/red-light/README.md"><img src="games/red-light/cover.jpg" alt="Red Light"></a><br><b><a href="games/red-light/README.md">Red Light</a></b><br>The light turns red, and the Keeper appears. Hide, run and look for the way out.<br><sub>Unity · psychological horror</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="games/cyberbot/README.md"><img src="games/cyberbot/cover.jpg" alt="CyberBot"></a><br><b><a href="games/cyberbot/README.md">CyberBot</a></b><br>A battle cyborg against endless waves of enemies. Hold out as long as you can.<br><sub>Unity · wave shooter</sub></td>
+<td width="50%" valign="top"><a href="games/knight-adventure/README.md"><img src="games/knight-adventure/cover.jpg" alt="Knight Adventure"></a><br><b><a href="games/knight-adventure/README.md">Knight Adventure</a></b><br>Traps, enemies and coins, and a level can be finished only without a single death.<br><sub>Unity · pixel platformer</sub></td>
+</tr>
+</table>

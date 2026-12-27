@@ -60,3 +60,20 @@
 <td width="50%"></td>
 </tr>
 </table>
+
+## Первые проекты на Unity
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="games/glitch-race/README.ru.md"><img src="games/glitch-race/cover.jpg" alt="Glitch Race"></a><br><b><a href="games/glitch-race/README.ru.md">Glitch Race</a></b><br>Гонки по конфетной стране, где сбоят сами трассы.<br><sub>Unity · гонки</sub></td>
+<td width="50%" valign="top"><a href="games/night-roder-delivery/README.ru.md"><img src="games/night-roder-delivery/cover.jpg" alt="Night Roder Delivery"></a><br><b><a href="games/night-roder-delivery/README.ru.md">Night Roder Delivery</a></b><br>Доставщик пиццы на мотоцикле в ночном городе, полном зомби.<br><sub>Unity · доставка и выживание</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="games/cold-winter/README.ru.md"><img src="games/cold-winter/cover.jpg" alt="Cold Winter"></a><br><b><a href="games/cold-winter/README.ru.md">Cold Winter</a></b><br>Заброшенный дом в ледяной пустоши. Главный враг здесь не монстр, а холод.<br><sub>Unity · хоррор на выживание</sub></td>
+<td width="50%" valign="top"><a href="games/red-light/README.ru.md"><img src="games/red-light/cover.jpg" alt="Red Light"></a><br><b><a href="games/red-light/README.ru.md">Red Light</a></b><br>Загорается красный свет, и появляется Хранитель. Прячьтесь, бегите и ищите выход.<br><sub>Unity · психологический хоррор</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="games/cyberbot/README.ru.md"><img src="games/cyberbot/cover.jpg" alt="CyberBot"></a><br><b><a href="games/cyberbot/README.ru.md">CyberBot</a></b><br>Боевой киборг против бесконечных волн врагов. Продержитесь как можно дольше.<br><sub>Unity · шутер с волнами врагов</sub></td>
+<td width="50%" valign="top"><a href="games/knight-adventure/README.ru.md"><img src="games/knight-adventure/cover.jpg" alt="Knight Adventure"></a><br><b><a href="games/knight-adventure/README.ru.md">Knight Adventure</a></b><br>Ловушки, враги и монеты, а пройти уровень можно только без единой смерти.<br><sub>Unity · пиксельный платформер</sub></td>
+</tr>
+</table>
