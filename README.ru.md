@@ -15,6 +15,35 @@
 </tr>
 </table>
 
+## Браузерные игры на Unity
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="games/dont-trust-the-cat/README.ru.md"><img src="games/dont-trust-the-cat/cover.jpg" alt="Don&#x27;t Trust the Cat"></a><br><b><a href="games/dont-trust-the-cat/README.ru.md">Don't Trust the Cat</a></b><br>Книжка-раскладушка, в которой кот комментирует каждую страницу и всегда врёт.<br><sub>Unity · браузер · платформер с подвохом</sub></td>
+<td width="50%" valign="top"><a href="games/wrong-floor-sir/README.ru.md"><img src="games/wrong-floor-sir/cover.jpg" alt="Wrong Floor, Sir"></a><br><b><a href="games/wrong-floor-sir/README.ru.md">Wrong Floor, Sir</a></b><br>Ночная смена лифтёра. Посмотрите на холл и гостя и решите: впустить или закрыть решётку.<br><sub>Unity · браузер · хоррор на внимательность</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="games/howl-and-towel/README.ru.md"><img src="games/howl-and-towel/cover.jpg" alt="Howl &amp; Towel"></a><br><b><a href="games/howl-and-towel/README.ru.md">Howl &amp; Towel</a></b><br>Портье с тыквой вместо головы управляет отелем для монстров, и каждый гость оставляет свой особый беспорядок.<br><sub>Unity · браузер · управление отелем</sub></td>
+<td width="50%" valign="top"><a href="games/stock-and-roll/README.ru.md"><img src="games/stock-and-roll/cover.jpg" alt="Stock &amp; Roll"></a><br><b><a href="games/stock-and-roll/README.ru.md">Stock &amp; Roll</a></b><br>Капибара на роликах управляет супермаркетом, где все любят рок-н-ролл.<br><sub>Unity · браузер · управление магазином</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="games/brush-and-bite/README.ru.md"><img src="games/brush-and-bite/cover.jpg" alt="Brush &amp; Bite"></a><br><b><a href="games/brush-and-bite/README.ru.md">Brush &amp; Bite</a></b><br>Маленькая птичка лечит зубы монстрам, и каждый пациент проверяет результат большим укусом.<br><sub>Unity · браузер · стоматолог для монстров</sub></td>
+<td width="50%" valign="top"><a href="games/dig-and-roar/README.ru.md"><img src="games/dig-and-roar/cover.jpg" alt="Dig &amp; Roar"></a><br><b><a href="games/dig-and-roar/README.ru.md">Dig &amp; Roar</a></b><br>Просверлите валун, очистите кости, соберите скелет, и он оживёт.<br><sub>Unity · браузер · раскопки и динозавры</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="games/spin-and-glaze/README.ru.md"><img src="games/spin-and-glaze/cover.jpg" alt="Spin &amp; Glaze"></a><br><b><a href="games/spin-and-glaze/README.ru.md">Spin &amp; Glaze</a></b><br>Вылепите горшок на круге, вырежьте узор, обожгите, раскрасьте и посмотрите, кто в нём поселится.<br><sub>Unity · браузер · гончарная мастерская</sub></td>
+<td width="50%" valign="top"><a href="games/whip-and-drip/README.ru.md"><img src="games/whip-and-drip/cover.jpg" alt="Whip &amp; Drip"></a><br><b><a href="games/whip-and-drip/README.ru.md">Whip &amp; Drip</a></b><br>Соберите коржи, покройте кремом, полейте глазурью, украсьте и отрежьте первый кусок.<br><sub>Unity · браузер · торты</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="games/rinse-and-shine/README.ru.md"><img src="games/rinse-and-shine/cover.jpg" alt="Rinse &amp; Shine"></a><br><b><a href="games/rinse-and-shine/README.ru.md">Rinse &amp; Shine</a></b><br>Енот с мойкой высокого давления отмывает всё: от резиновой уточки до замка.<br><sub>Unity · браузер · мойка высокого давления</sub></td>
+<td width="50%" valign="top"><a href="games/bash-and-slash/README.ru.md"><img src="games/bash-and-slash/cover.jpg" alt="Bash &amp; Slash"></a><br><b><a href="games/bash-and-slash/README.ru.md">Bash &amp; Slash</a></b><br>Нагрейте, выкуйте, заточите и соберите клинок, а клиент проверит его на тыкве.<br><sub>Unity · браузер · кузница</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="games/snip-and-snuggle/README.ru.md"><img src="games/snip-and-snuggle/cover.jpg" alt="Snip &amp; Snuggle"></a><br><b><a href="games/snip-and-snuggle/README.ru.md">Snip &amp; Snuggle</a></b><br>Мойте, сушите, стригите и красьте 16 зверей, вплоть до монстра из-под кровати.<br><sub>Unity · браузер · груминг</sub></td>
+<td width="50%" valign="top"><a href="games/honk-and-haggle/README.ru.md"><img src="games/honk-and-haggle/cover.jpg" alt="Honk &amp; Haggle"></a><br><b><a href="games/honk-and-haggle/README.ru.md">Honk &amp; Haggle</a></b><br>Купите развалюху, сбейте цену, почините, перекрасьте и продайте с выгодой.<br><sub>Unity · браузер · автосалон</sub></td>
+</tr>
+</table>
+
 ## Прототипы и игры в разработке
 
 <table>
