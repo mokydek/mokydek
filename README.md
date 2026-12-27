@@ -22,3 +22,12 @@ Roblox and Unity projects. Click a game for screenshots, details and code. [Ру
 <td width="50%"></td>
 </tr>
 </table>
+
+## Prototypes and works in progress
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="games/poison-soul/README.md"><img src="games/poison-soul/cover.jpg" alt="Poison Soul"></a><br><b><a href="games/poison-soul/README.md">Poison Soul</a></b><br>Take the shape of your enemies and fight with their magic. Pixel art, five waves and a boss.<br><sub>Unity · 2D action</sub></td>
+<td width="50%"></td>
+</tr>
+</table>
