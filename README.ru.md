@@ -19,7 +19,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="games/seal-the-driveway/README.ru.md"><img src="games/seal-the-driveway/cover.jpg" alt="Seal the Driveway!"></a><br><b><a href="games/seal-the-driveway/README.ru.md">Seal the Driveway!</a></b><br>Уберите мусор, вылейте герметик и растяните его по старой дороге, пока она не заблестит.<br><sub>Roblox · спокойная кооперативная работа · <a href="https://www.roblox.com/games/93292814164695">Играть в Roblox</a></sub></td>
-<td width="50%"></td>
+<td width="50%" valign="top"><a href="games/panna/README.ru.md"><img src="games/panna/cover.jpg" alt="Panna Football"></a><br><b><a href="games/panna/README.ru.md">Panna Football</a></b><br>Уличный футбол один на один. Прокиньте мяч сопернику между ног, и это тоже очко.<br><sub>Roblox · уличный футбол · <a href="https://www.roblox.com/games/120753786755707">Играть в Roblox</a></sub></td>
 </tr>
 </table>
 

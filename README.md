@@ -19,7 +19,7 @@ Roblox and Unity projects. Click a game for screenshots, details and code. [Ру
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="games/seal-the-driveway/README.md"><img src="games/seal-the-driveway/cover.jpg" alt="Seal the Driveway!"></a><br><b><a href="games/seal-the-driveway/README.md">Seal the Driveway!</a></b><br>Clear the litter, pour sealer and spread it over a cracked driveway until it shines.<br><sub>Roblox · relaxing co-op job · <a href="https://www.roblox.com/games/93292814164695">Play on Roblox</a></sub></td>
-<td width="50%"></td>
+<td width="50%" valign="top"><a href="games/panna/README.md"><img src="games/panna/cover.jpg" alt="Panna Football"></a><br><b><a href="games/panna/README.md">Panna Football</a></b><br>Street football one on one. Play the ball between the opponent’s legs, and that counts as a point too.<br><sub>Roblox · street football · <a href="https://www.roblox.com/games/120753786755707">Play on Roblox</a></sub></td>
 </tr>
 </table>
 
